@@ -1,55 +1,20 @@
 <div align="center">
 
-![ascii-profile](./ascii-profile-default.svg)
+<img src="./assets/hero.svg" width="100%" alt="Matheus, TypeScript and Rust developer" />
+<img src="./assets/about.svg" width="100%" alt="Sobre mim, no formato de um git log" />
+<img src="./assets/stack.svg" width="100%" alt="Linguagens que eu uso" />
+<img src="./assets/stats.svg" width="100%" alt="Estatísticas e linguagens mais usadas" />
+<img src="./assets/streak.svg" width="100%" alt="Calendário de contribuições do último ano" />
+<img src="./assets/projects.svg" width="100%" alt="Projetos" />
+
+<a href="https://github.com/Zelphh/whats-recap"><img src="./assets/project-1.svg" width="49%" alt="whats-recap" /></a>
+<a href="https://github.com/Zelphh/Spatium"><img src="./assets/project-2.svg" width="49%" alt="Spatium" /></a>
+<a href="https://github.com/Zelphh/dscommerce"><img src="./assets/project-3.svg" width="49%" alt="dscommerce" /></a>
+<a href="https://github.com/Zelphh/conway-s-game"><img src="./assets/project-4.svg" width="49%" alt="conway-s-game" /></a>
+
+<a href="https://www.linkedin.com/in/matheusmtar/"><img src="./assets/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/maths.mt"><img src="./assets/link-instagram.svg" width="24%" alt="Instagram" /></a>
+
+<img src="./assets/push.svg" width="100%" alt="git push origin main: everything up-to-date" />
 
 </div>
-
----
-
-## 🌐 Meios de contato
-
-<p>
-  <a href="https://www.instagram.com/maths.mt" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/matheusmtar/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 💼 Stack profissional
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,postgres,mysql,rust,git" />
-</p>
-
-## 🧰 Outras linguagens e ferramentas
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,typescript,python,c,postman" />
-</p>
-
-## 📖 Estudando atualmente
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,docker,tauri" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api?username=zelphh&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=zelphh&layout=compact&langs_count=6&theme=github_dark"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=zelphh&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zelphh&theme=github-compact&hide_border=true" />
-</p>
