@@ -12,8 +12,8 @@
 <a href="https://github.com/Zelphh/dscommerce"><img src="./assets/project-3.svg" width="49%" alt="dscommerce" /></a>
 <a href="https://github.com/Zelphh/conway-s-game"><img src="./assets/project-4.svg" width="49%" alt="conway-s-game" /></a>
 
-<a href="https://www.linkedin.com/in/matheusmtar/"><img src="./assets/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/maths.mt"><img src="./assets/link-instagram.svg" width="24%" alt="Instagram" /></a>
+<a href="https://linkedin.com/in/matheusmtar/"><img src="./assets/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+<a href="https://instagram.com/maths.mt"><img src="./assets/link-instagram.svg" width="24%" alt="Instagram" /></a>
 
 <img src="./assets/push.svg" width="100%" alt="git push origin main: everything up-to-date" />
 
